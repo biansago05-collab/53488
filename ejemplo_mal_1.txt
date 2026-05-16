@@ -1,0 +1,3 @@
+según 1 {
+    caso 1: { imprimir("Esto va a tirar error"); }
+} finsegún

@@ -1,0 +1,5 @@
+según 2 hacer {
+    caso 1: { salir; }
+    caso 2: { imprimir("Trabajo aprobado"); }
+    defecto: { imprimir("Fin"); }
+} finsegún

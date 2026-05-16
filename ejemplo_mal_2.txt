@@ -1,0 +1,2 @@
+según 1 hacer {
+    caso 1: { salir; }
